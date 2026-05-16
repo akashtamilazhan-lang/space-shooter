@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Blitz — Space Shooter</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-row">
+        <span class="label">SCORE</span>
+        <span id="score">0</span>
+      </div>
+      <div class="hud-row">
+        <span class="label">WAVE</span>
+        <span id="wave">1</span>
+      </div>
+      <div class="hud-row lives-row">
+        <span class="label">LIVES</span>
+        <div id="lives"></div>
+      </div>
+    </div>
+    <div id="overlay" class="hidden">
+      <h1 id="overlay-title">STAR BLITZ</h1>
+      <p id="overlay-subtitle">Destroy the invaders. Survive the void.</p>
+      <p id="overlay-score" class="hidden"></p>
+      <button id="overlay-btn" type="button">START GAME</button>
+      <p class="controls">
+        <kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> move ·
+        <kbd>Space</kbd> fire · <kbd>P</kbd> pause
+      </p>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
